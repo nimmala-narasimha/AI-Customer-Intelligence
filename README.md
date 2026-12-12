@@ -8,7 +8,25 @@ An end-to-end Machine Learning and Business Intelligence project that analyzes c
 AI Customer Intelligence combines data analytics, SQL, Machine Learning, and an interactive Streamlit dashboard to explore customer churn patterns and generate individual churn predictions.
 
 ## ✨ Key Features
+## 📸 Dashboard Preview
 
+### Executive Overview
+![Executive Overview](screenshots/executive-overview.png)
+
+### Customer Analytics
+![Customer Analytics](screenshots/customer-analytics.png)
+
+### AI Churn Prediction
+![AI Churn Prediction](screenshots/ai-churn-prediction.png)
+
+### Customer Risk Intelligence
+![Customer Risk Intelligence](screenshots/customer-risk-intelligence.png)
+
+### Retention Strategy
+![Retention Strategy](screenshots/retention-strategy.png)
+
+### Model Performance
+![Model Performance](screenshots/model-performance.png)
 - Executive Overview dashboard
 - Customer Analytics and churn trends
 - AI-powered customer churn prediction
