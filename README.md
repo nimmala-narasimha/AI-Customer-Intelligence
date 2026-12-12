@@ -1,168 +1,112 @@
-**# AI Customer Intelligence**
+# 📊 AI Customer Intelligence
+### Customer Churn Prediction & Retention Analytics
 
-**### Customer Churn Prediction \& Retention Analytics**
+An end-to-end Machine Learning and Business Intelligence project that analyzes customer behavior, predicts churn risk, and supports data-driven customer retention decisions.
 
+## 🚀 Project Overview
 
+AI Customer Intelligence combines data analytics, SQL, Machine Learning, and an interactive Streamlit dashboard to explore customer churn patterns and generate individual churn predictions.
 
-An end-to-end machine learning project that analyzes customer behavior, predicts customer churn, and supports data-driven customer retention strategies.
+## ✨ Key Features
 
+- Executive Overview dashboard
+- Customer Analytics and churn trends
+- AI-powered customer churn prediction
+- Customer Risk Intelligence
+- Retention Strategy insights
+- Model Performance evaluation
 
+## 🛠️ Tech Stack
 
-\## Project Overview
+- **Programming:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Database:** SQL
+- **Machine Learning:** Scikit-learn, Random Forest
+- **Visualization:** Plotly
+- **Dashboard:** Streamlit
+- **Model Storage:** Joblib
 
-AI Customer Intelligence uses customer data to identify churn patterns, estimate churn risk, and recommend retention actions through an interactive Streamlit dashboard.
-
-
-
-\## Key Features
-
-\- Customer data cleaning and preprocessing
-
-\- Exploratory Data Analysis using Python
-
-\- SQL-based customer analytics
-
-\- Customer churn prediction using Machine Learning
-
-\- Customer risk segmentation
-
-\- Interactive Streamlit dashboard
-
-\- Individual customer churn prediction
-
-\- Retention recommendations
-
-
-
-\## Technologies Used
-
-\- Python
-
-\- Pandas
-
-\- NumPy
-
-\- SQL
-
-\- Scikit-learn
-
-\- Streamlit
-
-\- Plotly
-
-\- Joblib
-
-
-
-\## Dataset
-
-IBM Telco Customer Churn Dataset.
-
-
-
-\- Total customers: 7,032
-
-\- Target variable: Churn
-
-
-
-\## Model Performance
-
-
-
-| Metric | Score |
-
-|---|---:|
-
-| Accuracy | 77% |
-
-| Churn Precision | 55% |
-
-| Churn Recall | 67% |
-
-| Churn F1-score | 61% |
-
-
-
-\## Project Structure
+## 📂 Project Structure
 
 ```text
-
 AI-Customer-Intelligence/
-
 ├── app.py
-
 ├── data/
-
-│   └── customers.csv
-
+│   ├── customers.csv
+│   ├── ibm_customers_cleaned.csv
+│   └── raw/
 ├── models/
-
-│   ├── churn\_model.pkl
-
-│   ├── model\_columns.pkl
-
-│   ├── ibm\_churn\_model.pkl
-
-│   └── ibm\_model\_columns.pkl
-
+│   ├── ibm_churn_model.pkl
+│   └── ibm_model_columns.pkl
 ├── src/
-
-│   ├── data\_analysis.py
-
-│   ├── inspect\_ibm\_data.py
-
-│   ├── prepare\_data.py
-
-│   ├── sql\_analysis.py
-
-│   └── train\_ibm\_model.py
-
-├── evaluate\_models.py
-
+├── requirements.txt
 └── README.md
-
 ```
 
+## 🤖 Machine Learning
 
+The project uses a Random Forest classifier trained on the IBM Telco Customer Churn dataset.
 
-\## How to Run
+The model analyzes customer information such as:
+- Customer tenure
+- Monthly and total charges
+- Contract type
+- Internet services
+- Payment method
+- Customer demographics
 
+## 📊 Model Evaluation
 
+The current test-set confusion matrix is:
+
+| | Predicted No Churn | Predicted Churn |
+|---|---:|---:|
+| Actual No Churn | 831 | 202 |
+| Actual Churn | 124 | 250 |
+
+Accuracy: **76.83%**
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nimmala-narasimha/AI-Customer-Intelligence.git
+cd AI-Customer-Intelligence
+```
 
 Install dependencies:
 
-
-
 ```bash
-
-pip install pandas numpy scikit-learn streamlit plotly joblib
-
+pip install -r requirements.txt
 ```
 
-
-
-Launch the dashboard:
-
-
+Run the dashboard:
 
 ```bash
-
 python -m streamlit run app.py
-
 ```
 
+## 📁 Dataset
 
+IBM Telco Customer Churn dataset. The project uses customer subscription and service information for churn analysis and prediction.
 
-\## Project Goal
+## 🎯 Project Goals
 
-To demonstrate practical skills in data analytics, SQL, machine learning, predictive modeling, and dashboard development.
+- Understand customer churn behavior.
+- Identify important churn patterns.
+- Predict customer churn risk.
+- Support data-driven retention strategies.
+- Demonstrate practical Python, SQL, ML, and dashboard development skills.
 
+## 👨‍💻 Author
 
+**Narasimha Nimmala**
 
-\## Author
+B.Tech – Computer Science and Engineering (Artificial Intelligence)
 
-BTech Computer Science and Engineering – Artificial Intelligence
+GitHub: [nimmala-narasimha](https://github.com/nimmala-narasimha)
 
+---
 
-
+*Developed as a Machine Learning and Business Intelligence portfolio project.*

@@ -8,3 +8,5 @@ app_flagship.py
 app_ibm.py
 app_simplified_backup.py
 README.md1.md
+database/customers.db
+src/backup/
