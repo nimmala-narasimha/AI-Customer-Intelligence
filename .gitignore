@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.env
+app_before_flagship.py
+app_flagship.py
+app_ibm.py
+app_simplified_backup.py
+README.md1.md

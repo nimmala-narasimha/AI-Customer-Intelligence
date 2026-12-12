@@ -1,0 +1,12 @@
+
+customer_id,gender,age,tenure,monthly_charges,total_charges,contract,internet_service,tech_support,churn
+1001,Male,25,2,70,140,Month-to-month,Fiber optic,No,Yes
+1002,Female,35,24,55,1320,One year,DSL,Yes,No
+1003,Male,45,12,80,960,Month-to-month,Fiber optic,No,Yes
+1004,Female,29,36,45,1620,Two year,DSL,Yes,No
+1005,Male,52,5,90,450,Month-to-month,Fiber optic,No,Yes
+1006,Female,41,48,60,2880,Two year,DSL,Yes,No
+1007,Male,31,8,75,600,Month-to-month,Fiber optic,No,Yes
+1008,Female,27,18,50,900,One year,DSL,Yes,No
+1009,Male,60,60,65,3900,Two year,DSL,Yes,No
+1010,Female,38,3,85,255,Month-to-month,Fiber optic,No,Yes
